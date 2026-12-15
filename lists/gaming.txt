@@ -2,7 +2,7 @@
 # Category: Gaming
 # Source: AdGuard HostlistsRegistry
 # https://github.com/AdguardTeam/HostlistsRegistry
-# Entries: 466
+# Entries: 469
 # Format: Domain and wildcard
 # YouTube excluded
 
@@ -118,6 +118,7 @@
 *.nintendo.pt
 *.nintendoswitch.cn
 *.nintendowifi.net
+*.origin-a.akamaihd.net
 *.origin.com
 *.origin.tv
 *.overeasy.club
@@ -199,6 +200,7 @@
 *.steamuserimages-a.akamaihd.net
 *.steamvideo-a.akamaihd.net
 *.swtor.com
+*.thesims3.com
 *.tnt-ea.com
 *.ubi.com
 *.ubisoft.com
@@ -434,6 +436,7 @@ steamusercontent.com
 steamuserimages-a.akamaihd.net
 steamvideo-a.akamaihd.net
 swtor.com
+thesims3.com
 tnt-ea.com
 ubi.com
 ubisoft.com
