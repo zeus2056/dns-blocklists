@@ -2,7 +2,7 @@
 # Category: Streaming
 # Source: AdGuard HostlistsRegistry
 # https://github.com/AdguardTeam/HostlistsRegistry
-# Entries: 489
+# Entries: 491
 # Format: Domain and wildcard
 # YouTube excluded
 
@@ -74,6 +74,7 @@
 *.disney-plus.net
 *.disney.playback.edge.bamgrid.com
 *.disneynow.com
+*.disneyplus.bn5x.net
 *.disneyplus.com
 *.dm-event.net
 *.dmcdn.net
@@ -316,6 +317,7 @@ discoveryplus.com
 disney-plus.net
 disney.playback.edge.bamgrid.com
 disneynow.com
+disneyplus.bn5x.net
 disneyplus.com
 dm-event.net
 dmcdn.net
