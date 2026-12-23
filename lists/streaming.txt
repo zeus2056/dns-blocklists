@@ -2,7 +2,7 @@
 # Category: Streaming
 # Source: AdGuard HostlistsRegistry
 # https://github.com/AdguardTeam/HostlistsRegistry
-# Entries: 491
+# Entries: 509
 # Format: Domain and wildcard
 # YouTube excluded
 
@@ -136,6 +136,7 @@
 *.iqiyi.com
 *.iqiyipic.com
 *.jtvnw.net
+*.kinopoisk.ru
 *.lionsgateplus.com
 *.livestream.com
 *.looke.com.br
@@ -173,6 +174,9 @@
 *.nflxsearch.net
 *.nflxso.net
 *.nflxvideo.net
+*.okko.ru
+*.okko.sport
+*.okko.tv
 *.ottvs.com.br
 *.paramountplus.com
 *.peacock.com
@@ -194,6 +198,10 @@
 *.qiyi.com
 *.qiyipic.com
 *.qy.net
+*.rtbcdn.ru
+*.rutube.ru
+*.rutube.tv
+*.rutubelist.ru
 *.samsung.wurl.tv
 *.samsungtvplus.com
 *.scdn.co
@@ -245,6 +253,7 @@
 *.vimeostatus.com
 *.vivoplay.com.br
 *.vivoplay.net
+*.vkvideo.ru
 *.voot.com
 *.yo9.com
 937theriver.com
@@ -381,6 +390,7 @@ iq.com
 iqiyi.com
 iqiyipic.com
 jtvnw.net
+kinopoisk.ru
 lionsgateplus.com
 livestream.com
 looke.com.br
@@ -419,6 +429,9 @@ nflximg.net
 nflxsearch.net
 nflxso.net
 nflxvideo.net
+okko.ru
+okko.sport
+okko.tv
 ottvs.com.br
 paramountplus.com
 peacock.com
@@ -440,6 +453,10 @@ pscdn.co
 qiyi.com
 qiyipic.com
 qy.net
+rtbcdn.ru
+rutube.ru
+rutube.tv
+rutubelist.ru
 samsung.wurl.tv
 samsungtvplus.com
 scdn.co
@@ -495,5 +512,6 @@ vimeoondemand.com
 vimeostatus.com
 vivoplay.com.br
 vivoplay.net
+vkvideo.ru
 voot.com
 yo9.com
