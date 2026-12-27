@@ -2,7 +2,7 @@
 # Category: Gaming
 # Source: AdGuard HostlistsRegistry
 # https://github.com/AdguardTeam/HostlistsRegistry
-# Entries: 469
+# Entries: 493
 # Format: Domain and wildcard
 # YouTube excluded
 
@@ -23,8 +23,12 @@
 *.blzstatic.cn
 *.bnet.163.com
 *.bnet.cn
+*.c4355.com
 *.callofduty.com
 *.callofdutyleague.com
+*.chess.com
+*.chesscomfiles.com
+*.chezz.xyz
 *.codmwest.com
 *.combateggs.com
 *.csgo.wmsj.cn
@@ -80,8 +84,11 @@
 *.hitman.io
 *.humanorganising.org
 *.ioi.dk
+*.justdoinghomework.com
 *.leagueoflegends.co.kr
 *.leagueoflegends.com
+*.lichess.org
+*.lichess1.org
 *.lol.riotgames.com
 *.lolstatic.com
 *.lolusercontent.com
@@ -122,12 +129,14 @@
 *.origin.com
 *.origin.tv
 *.overeasy.club
+*.plansformyfuture.com
 *.playartifact.com
 *.playstation-cloud.com
 *.playstation-cloud.net
 *.playstation.com
 *.playstation.net
 *.playvalorant.com
+*.pleasedontblockchess.com
 *.pvp.net
 *.rbx.cn
 *.rbx.com
@@ -150,6 +159,8 @@
 *.rsg.sc
 *.s.team
 *.scea.com
+*.schoolnetworkadminsarethebest.com
+*.schoolschoolschool.com
 *.scrambled.tech
 *.scrambled.today
 *.scrambled.us
@@ -199,6 +210,7 @@
 *.steamusercontent.com
 *.steamuserimages-a.akamaihd.net
 *.steamvideo-a.akamaihd.net
+*.superhardalgebraproblems.com
 *.swtor.com
 *.thesims3.com
 *.tnt-ea.com
@@ -256,8 +268,12 @@ blz-contentstack.com
 blzstatic.cn
 bnet.163.com
 bnet.cn
+c4355.com
 callofduty.com
 callofdutyleague.com
+chess.com
+chesscomfiles.com
+chezz.xyz
 cloudsync-prod.s3.amazonaws.com
 codmwest.com
 combateggs.com
@@ -314,8 +330,11 @@ hitman.com
 hitman.io
 humanorganising.org
 ioi.dk
+justdoinghomework.com
 leagueoflegends.co.kr
 leagueoflegends.com
+lichess.org
+lichess1.org
 lol.riotgames.com
 lolstatic.com
 lolusercontent.com
@@ -356,12 +375,14 @@ origin-a.akamaihd.net
 origin.com
 origin.tv
 overeasy.club
+plansformyfuture.com
 playartifact.com
 playstation-cloud.com
 playstation-cloud.net
 playstation.com
 playstation.net
 playvalorant.com
+pleasedontblockchess.com
 pvp.net
 rbx.cn
 rbx.com
@@ -385,6 +406,8 @@ rsg.sc
 rtm.tnt-ea.com
 s.team
 scea.com
+schoolnetworkadminsarethebest.com
+schoolschoolschool.com
 scrambled.tech
 scrambled.today
 scrambled.us
@@ -435,6 +458,7 @@ steamusercontent-a.akamaihd.net
 steamusercontent.com
 steamuserimages-a.akamaihd.net
 steamvideo-a.akamaihd.net
+superhardalgebraproblems.com
 swtor.com
 thesims3.com
 tnt-ea.com
